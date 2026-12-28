@@ -19,7 +19,7 @@ The value is practical: better creator and campaign decisions, earlier warning o
 ## Currently
 
 - **Founder, Meridian Intelligence Company**: a New York company building custom marketing and advertising intelligence for brand teams: niche research reports, white papers, and trend forecasting grounded in how Black American and creator audiences actually signal meaning, before money is spent against a guess.
-- **Research lead, [AI & Culture Intelligence Radar](https://github.com/epj86/ai-culture-radar)**: independent applied research, documented in public, testing whether AI models interpret Black American vernacular, cultural references, and ambiguous marketing briefs accurately, acknowledge uncertainty, and avoid stereotyping. Protocol and dataset are versioned and inspectable; findings are published only when the evidence supports them.
+- **Research lead, [How AI Reads Black Culture](https://github.com/epj86/how-ai-reads-black-culture)**: independent applied research, documented in public, testing whether AI models interpret Black American vernacular, cultural references, and ambiguous marketing briefs accurately, acknowledge uncertainty, and avoid stereotyping. Protocol and dataset are versioned and inspectable; findings are published only when the evidence supports them.
 - **Morehouse College**: Applied Management Studies, with a research focus on culture, social media, and Black life in America.
 
 ## Background
